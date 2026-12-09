@@ -809,3 +809,31 @@ img {
   border: 0;
   cursor: pointer;
 }
+
+.galerie-cours {
+  max-inline-size: 45rem;
+  padding-inline: var(--espace-24);
+}
+
+.galerie-cours h2 {
+  margin: 0 0 var(--espace-16);
+}
+
+.galerie-cours__photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espace-16);
+  margin: 0;
+  padding: 0;
+}
+
+.galerie-cours__photos > li {
+  display: block;
+}
+
+.galerie-cours__photos img {
+  inline-size: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--rayon-carte);
+  object-fit: cover;
+}
