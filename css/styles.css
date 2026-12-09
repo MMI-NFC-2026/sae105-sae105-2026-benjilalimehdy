@@ -565,3 +565,32 @@ img {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+.citation-association {
+  display: grid;
+  gap: var(--espace-8);
+  max-inline-size: 42rem;
+  margin: var(--espace-24);
+  padding: var(--espace-16);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-inversee);
+  color: var(--couleur-texte-inverse);
+  font-family: var(--police-titres);
+  font-weight: 600;
+}
+
+.citation-association blockquote,
+.citation-association p {
+  margin: 0;
+}
+
+.citation-association blockquote {
+  color: var(--couleur-accent-secondaire);
+  font-size: var(--taille-intertitre);
+  line-height: 1.25;
+}
+
+.citation-association figcaption {
+  font-size: var(--taille-citation);
+  line-height: 1.2;
+}
