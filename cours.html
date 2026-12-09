@@ -7,9 +7,15 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header>
-    <a href="index.html">Dévers</a>
-    <nav aria-label="Navigation principale">
+  <header class="entete">
+    <a class="entete__logo" href="index.html">
+      <img src="medias/icones/logo.svg" width="24" height="24" alt="">
+      Dévers
+    </a>
+    <button class="entete__bouton" type="button" popovertarget="menu-site" aria-label="Menu">
+      <img src="medias/icones/menu.svg" width="24" height="24" alt="">
+    </button>
+    <nav class="menu-site" id="menu-site" popover aria-label="Navigation principale">
       <ul>
         <li><a href="cours.html" aria-current="page">Les cours</a></li>
         <li><a href="l-association.html">L’association</a></li>
@@ -110,16 +116,27 @@
     </ul>
   </main>
 
-  <footer>
-    <p><a href="index.html">Dévers</a></p>
-    <p>Salle d’escalade associative</p>
-    <address>
-      18 rue de la Halle, 25200 Grand-Charmont<br>
-      <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
-      <a href="tel:+33353010077">03 53 01 00 77</a>
+  <footer class="pied-page">
+    <a class="pied-page__logo" href="index.html">
+      <img src="medias/icones/logo-pied.svg" width="24" height="24" alt="">
+      Dévers
+    </a>
+    <div class="pied-page__infos">
+      <p><strong>Salle d’escalade associative</strong></p>
+      <p>18 rue de la Halle, 25200 Grand-Charmont</p>
+      <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
+    </div>
+    <address class="pied-page__contact">
+      <a href="mailto:salut@devers-escalade.fr">
+        <img src="medias/icones/courriel.svg" width="20" height="20" alt="">
+        <span>salut@devers-escalade.fr</span>
+      </a>
+      <a href="tel:+33353010077">
+        <img src="medias/icones/telephone.svg" width="20" height="20" alt="">
+        <span>03 53 01 00 77</span>
+      </a>
     </address>
-    <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
-    <nav aria-label="Navigation de pied de page">
+    <nav class="pied-page__nav" aria-label="Navigation de pied de page">
       <ul>
         <li><a href="cours.html" aria-current="page">Les cours</a></li>
         <li><a href="l-association.html">L’association</a></li>
@@ -127,7 +144,7 @@
         <li><a href="mentions-legales.html">Mentions légales</a></li>
       </ul>
     </nav>
-    <p>© 2027 Dévers — association loi 1901</p>
+    <p class="pied-page__copyright">© 2027 Dévers — association loi 1901</p>
   </footer>
 </body>
 </html>
