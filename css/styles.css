@@ -388,13 +388,13 @@ img {
   padding: var(--espace-16) var(--espace-16) var(--espace-24);
 }
 
-.carte-cours__contenu h3 a {
+.carte-cours__contenu :is(h2, h3) a {
   color: inherit;
   text-decoration: none;
 }
 
-.carte-cours__contenu h3 a:hover,
-.carte-cours__contenu h3 a:focus-visible {
+.carte-cours__contenu :is(h2, h3) a:hover,
+.carte-cours__contenu :is(h2, h3) a:focus-visible {
   text-decoration: underline;
 }
 
@@ -485,5 +485,83 @@ img {
   .premiere-seance ol {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: var(--espace-48);
+  }
+}
+
+.carte-cours__contenu :is(h2, h3, p) {
+  margin: 0;
+}
+
+.carte-cours__contenu :is(h2, h3) {
+  font-size: var(--taille-intertitre);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: normal;
+}
+
+.catalogue-cours {
+  display: grid;
+  gap: var(--espace-24);
+  max-inline-size: 69rem;
+  margin: var(--espace-24) auto var(--espace-48);
+  padding-inline: var(--espace-24);
+}
+
+.catalogue-cours > li {
+  display: block;
+  min-inline-size: 0;
+}
+
+.autre-cours {
+  padding: var(--espace-24);
+}
+
+.autre-cours .carte-cours {
+  max-inline-size: 21rem;
+}
+
+.carte-cours--inclinee {
+  --inclinaison: -1.5deg;
+  block-size: 100%;
+  rotate: var(--inclinaison);
+  transition: rotate 180ms ease-out;
+}
+
+.catalogue-cours > li:nth-child(even) .carte-cours--inclinee {
+  --inclinaison: 1.5deg;
+}
+
+.carte-cours--inclinee .carte-cours__photo {
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--rayon-carte);
+}
+
+.carte-cours--inclinee:focus-within {
+  rotate: 0deg;
+}
+
+@media (hover: hover) {
+  .carte-cours--inclinee:hover {
+    rotate: 0deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carte-cours--inclinee {
+    rotate: none;
+    transition: none;
+  }
+}
+
+@media (min-width: 42rem) {
+  .catalogue-cours {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .catalogue-cours {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
