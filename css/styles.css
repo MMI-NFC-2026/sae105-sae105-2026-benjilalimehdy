@@ -1,0 +1,116 @@
+@font-face {
+  font-family: Grandstander;
+  src: url("../polices/grandstander.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Lexend;
+  src: url("../polices/lexend.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --couleur-surface: #fffaf2;
+  --couleur-surface-secondaire: #ffead6;
+  --couleur-surface-inversee: #2a1e5c;
+  --couleur-texte: #1f1a33;
+  --couleur-texte-secondaire: #554e66;
+  --couleur-texte-inverse: #fffaf2;
+  --couleur-accent: #6a2bd9;
+  --couleur-accent-secondaire: #ffd166;
+  --couleur-bordure: #f0d6bd;
+  --couleur-bordure-sur-fond-sombre: #f5ede3;
+
+  --police-titres: Grandstander, system-ui, sans-serif;
+  --police-texte: Lexend, system-ui, sans-serif;
+  --taille-petite: 0.875rem;
+  --taille-texte: 1.0625rem;
+  --taille-intertitre: 1.3125rem;
+  --taille-citation: 1.6875rem;
+  --taille-titre-section: 2.0625rem;
+  --taille-titre-page: 2.625rem;
+
+  --espace-4: 0.25rem;
+  --espace-8: 0.5rem;
+  --espace-12: 0.75rem;
+  --espace-16: 1rem;
+  --espace-24: 1.5rem;
+  --espace-32: 2rem;
+  --espace-48: 3rem;
+  --rayon-carte: 1.5rem;
+  --rayon-pilule: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--couleur-surface);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  font-size: var(--taille-texte);
+  line-height: 1.55;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--police-titres);
+}
+
+h1 {
+  font-size: var(--taille-titre-page);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: var(--taille-titre-section);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+h3 {
+  font-size: var(--taille-intertitre);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+small {
+  font-size: var(--taille-petite);
+}
+
+a {
+  color: var(--couleur-accent);
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: var(--espace-4);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  max-inline-size: 100%;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+}
