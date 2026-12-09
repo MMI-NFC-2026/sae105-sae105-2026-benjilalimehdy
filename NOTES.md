@@ -4,11 +4,15 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 
 ## La maquette
 
+La maquette mobile de 360 px sert de référence pour l’ordre des sections, la palette et les espacements. Sur un grand écran, la photo de l’accroche passe à droite et les trois cartes apparaissent sur la même ligne.
+
 ## Le HTML
 
 Les sept pages reprennent le contenu du kit. Les titres, les listes et les régions de page structurent le contenu. Nu HTML Checker n’a signalé aucune erreur.
 
 ## Le CSS
+
+Une feuille commune contient les variables dans :root, les styles de base et les styles de chaque bloc. Grandstander sert aux titres et Lexend au texte courant. Sur mobile, les cartes gardent leur hauteur propre et le bouton de réservation occupe moins de place en largeur.
 
 ## Le défi de ma charte
 

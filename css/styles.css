@@ -356,6 +356,7 @@ img {
 
 .cours-saison__liste {
   display: flex;
+  align-items: flex-start;
   gap: var(--espace-16);
   inline-size: 100%;
   min-inline-size: 0;
@@ -448,6 +449,12 @@ img {
   max-inline-size: 67ch;
 }
 
+@media (max-width: 24rem) {
+  .adhesion .bouton {
+    padding-inline: var(--espace-16);
+  }
+}
+
 @media (min-width: 52rem) {
   .accroche {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -465,6 +472,10 @@ img {
     align-self: stretch;
     block-size: 100%;
     min-block-size: 15rem;
+  }
+
+  .cours-saison__liste {
+    align-items: stretch;
   }
 
   .cours-saison__liste > li {
