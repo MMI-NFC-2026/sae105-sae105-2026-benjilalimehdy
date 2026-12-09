@@ -25,20 +25,23 @@
     </nav>
   </header>
 
-  <main>
-    <nav aria-label="Fil d’Ariane">
+  <main class="page-interieure association">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
       <ol>
         <li><a href="index.html">Accueil</a></li>
-        <li aria-current="page">L’association</li>
+        <li aria-current="page"><span aria-hidden="true">/</span>L’association</li>
       </ol>
     </nav>
     <h1>L’association</h1>
-    <p>Dévers est une association de grimpeurs créée en 2015 : 450 adhérents, une salle de bloc ouverte sept jours sur sept, et des bénévoles qui ouvrent eux-mêmes les blocs.</p>
+    <p class="page-interieure__intro">Dévers est une association de grimpeurs créée en 2015 : 450 adhérents, une salle de bloc ouverte sept jours sur sept, et des bénévoles qui ouvrent eux-mêmes les blocs.</p>
 
-    <section>
-      <h2>Une séance de bloc</h2>
-      <p>La vidéo sous-titrée sera ajoutée ici.</p>
-    </section>
+    <figure class="association__presentation">
+      <img src="medias/web/accroche-640.webp" srcset="medias/web/accroche-640.webp 640w, medias/web/accroche-1200.webp 1200w" sizes="(min-width: 46rem) 43rem, calc(100vw - 3rem)" width="640" height="394" alt="">
+      <figcaption>
+        <strong>Découvrir Dévers</strong>
+        <small>Vidéo de présentation · 1 min 30</small>
+      </figcaption>
+    </figure>
     <section>
       <h2>Notre histoire</h2>
       <p>Avant Dévers, les grimpeurs du Pays de Montbéliard faisaient une heure de route pour trouver une salle. En 2015, une bande d’amis a loué un ancien entrepôt et construit les premiers murs pendant six mois de week-ends.</p>
@@ -54,16 +57,16 @@
 
     <section>
       <h2>L’équipe</h2>
-      <ul>
-        <li>Hugo Tisserand — Président</li>
-        <li>Sarah Lopez — Monitrice diplômée d’État</li>
-        <li>Antoine Mercier — Ouvreur bénévole</li>
+      <ul class="association__equipe">
+        <li><strong>Hugo Tisserand</strong><small>Président</small></li>
+        <li><strong>Sarah Lopez</strong><small>Monitrice diplômée d’État</small></li>
+        <li><strong>Antoine Mercier</strong><small>Ouvreur bénévole</small></li>
       </ul>
     </section>
 
     <section>
       <h2>Nos partenaires</h2>
-      <ul>
+      <ul class="association__partenaires">
         <li>Vertical Shop</li>
         <li>Les Prises du Jura</li>
         <li>Cabinet de kinésithérapie du Parc</li>

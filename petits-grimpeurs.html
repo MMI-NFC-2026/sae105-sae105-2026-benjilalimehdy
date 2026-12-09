@@ -25,51 +25,53 @@
     </nav>
   </header>
 
-  <main>
-    <nav aria-label="Fil d’Ariane">
+  <main class="page-interieure fiche-cours fiche-cours--enfants">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
       <ol>
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="cours.html">Les cours</a></li>
-        <li aria-current="page">Petits grimpeurs</li>
+        <li><span aria-hidden="true">/</span><a href="cours.html">Les cours</a></li>
+        <li aria-current="page"><span aria-hidden="true">/</span>Petits grimpeurs</li>
       </ol>
     </nav>
-    <p>Découverte</p>
-    <h1>Petits grimpeurs</h1>
-    <p>Un cours pour découvrir l’escalade par le jeu : grimper, tomber sans peur, trouver son chemin dans un bloc. À la fin de l’année, ils vous dépasseront.</p>
-    <figure>
-      <img src="medias/web/item-1-petits-grimpeurs-640.webp" srcset="medias/web/item-1-petits-grimpeurs-640.webp 640w, medias/web/item-1-petits-grimpeurs-1200.webp 1200w" sizes="100vw" width="640" height="360" alt="Une enfant grimpe sur un mur aux prises colorées">
+    <div class="fiche-cours__titre">
+      <p class="etiquette fiche-cours__niveau">Découverte</p>
+      <h1>Petits grimpeurs</h1>
+      <p class="page-interieure__intro">Un cours pour découvrir l’escalade par le jeu : grimper, tomber sans peur, trouver son chemin dans un bloc. À la fin de l’année, ils vous dépasseront.</p>
+    </div>
+    <figure class="fiche-cours__photo">
+      <img src="medias/web/item-1-petits-grimpeurs-640.webp" srcset="medias/web/item-1-petits-grimpeurs-640.webp 640w, medias/web/item-1-petits-grimpeurs-1200.webp 1200w" sizes="(min-width: 46rem) 43rem, calc(100vw - 3rem)" width="640" height="360" alt="Une enfant grimpe sur un mur aux prises colorées">
       <figcaption>Les petits grimpeurs sur le mur des débutants.</figcaption>
     </figure>
 
     <section>
-      <h2>Infos pratiques</h2>
-      <dl>
-        <dt>Public</dt>
-        <dd>enfants de 6 à 11 ans</dd>
-        <dt>Niveau</dt>
-        <dd>découverte, aucune expérience demandée</dd>
-        <dt>Créneau</dt>
-        <dd>mercredi, 14 h – 15 h 30</dd>
-        <dt>Durée</dt>
-        <dd>30 séances, de septembre à juin</dd>
-        <dt>Tarif</dt>
-        <dd>210 € l’année, chaussons prêtés</dd>
+      <h2 class="visuellement-masque">Infos pratiques</h2>
+      <dl class="fiche-cours__infos">
+        <div><dt>Public</dt>
+        <dd>enfants de 6 à 11 ans</dd></div>
+        <div><dt>Niveau</dt>
+        <dd>découverte, aucune expérience demandée</dd></div>
+        <div><dt>Créneau</dt>
+        <dd>mercredi, 14 h – 15 h 30</dd></div>
+        <div><dt>Durée</dt>
+        <dd>30 séances, de septembre à juin</dd></div>
+        <div><dt>Tarif</dt>
+        <dd>210 € l’année, chaussons prêtés</dd></div>
       </dl>
-      <a href="contact.html">Réserver une séance d’essai</a>
+      <a class="bouton" href="contact.html"><span>Réserver une séance d’essai</span><img src="medias/icones/fleche-claire.svg" width="24" height="24" alt=""></a>
     </section>
 
     <section>
       <h2>Ce qu’ils vont apprendre</h2>
-      <ul>
+      <ol class="etapes etapes--compactes">
         <li>Se réceptionner sur le tapis en toute sécurité</li>
         <li>Lire un bloc avant de le grimper</li>
         <li>Pousser sur les jambes plutôt que tirer sur les bras</li>
         <li>Respecter les autres grimpeurs et attendre son tour</li>
-      </ul>
+      </ol>
     </section>
 
     <section>
-      <h2>À apporter</h2>
+      <h2 class="fiche-cours__materiel">À apporter</h2>
       <p>Une tenue souple, une bouteille d’eau et un goûter. Les chaussons sont prêtés toute l’année.</p>
     </section>
 

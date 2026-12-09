@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dévers — Salle d’escalade associative</title>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/carrousel.js" defer></script>
 </head>
 <body>
   <header class="entete">
@@ -38,9 +39,9 @@
       <h2>Les cours de la saison</h2>
       <p>De septembre à juin, hors vacances scolaires. La séance d’essai est offerte.</p>
 
-      <ul class="cours-saison__liste" tabindex="0" aria-label="Les trois cours présentés">
+      <ul class="cours-saison__liste" id="carrousel-cours" tabindex="0" aria-label="Les trois cours présentés">
         <li>
-          <article class="carte-cours">
+          <article class="carte-cours carte-cours--inclinee">
             <img class="carte-cours__photo" src="medias/web/item-1-petits-grimpeurs-640.webp" srcset="medias/web/item-1-petits-grimpeurs-640.webp 640w, medias/web/item-1-petits-grimpeurs-1200.webp 1200w" sizes="(min-width: 72rem) 22rem, (min-width: 52rem) 30vw, (min-width: 24rem) 21rem, calc(100vw - 3rem)" width="640" height="360" alt="Une enfant grimpe sur un mur aux prises colorées" loading="lazy">
             <div class="carte-cours__contenu">
               <p class="etiquette">Découverte</p>
@@ -51,7 +52,7 @@
           </article>
         </li>
         <li>
-          <article class="carte-cours">
+          <article class="carte-cours carte-cours--inclinee">
             <img class="carte-cours__photo" src="medias/web/item-3-premiers-pas-adultes-640.webp" srcset="medias/web/item-3-premiers-pas-adultes-640.webp 640w, medias/web/item-3-premiers-pas-adultes-960.webp 960w" sizes="(min-width: 72rem) 22rem, (min-width: 52rem) 30vw, (min-width: 24rem) 21rem, calc(100vw - 3rem)" width="640" height="427" alt="Une grimpeuse sous un mur en dévers, devant un groupe" loading="lazy">
             <div class="carte-cours__contenu">
               <p class="etiquette">Découverte</p>
@@ -62,7 +63,7 @@
           </article>
         </li>
         <li>
-          <article class="carte-cours">
+          <article class="carte-cours carte-cours--inclinee">
             <img class="carte-cours__photo" src="medias/web/item-4-technique-et-lecture-de-bloc-640.webp" srcset="medias/web/item-4-technique-et-lecture-de-bloc-640.webp 640w, medias/web/item-4-technique-et-lecture-de-bloc-1200.webp 1200w" sizes="(min-width: 72rem) 22rem, (min-width: 52rem) 30vw, (min-width: 24rem) 21rem, calc(100vw - 3rem)" width="640" height="427" alt="Un grimpeur évolue autour de gros volumes jaunes" loading="lazy">
             <div class="carte-cours__contenu">
               <p class="etiquette">Progression</p>
@@ -74,12 +75,22 @@
         </li>
       </ul>
 
+      <div class="cours-saison__commandes" hidden>
+        <button type="button" aria-controls="carrousel-cours" data-pas="-1">
+          <img src="medias/icones/fleche-carrousel.svg" width="24" height="24" alt="">
+          Précédent
+        </button>
+        <button type="button" aria-controls="carrousel-cours" data-pas="1">
+          Suivant
+          <img src="medias/icones/fleche-carrousel.svg" width="24" height="24" alt="">
+        </button>
+      </div>
       <a class="bouton bouton--contour" href="cours.html"><span>Les 6 cours</span><img src="medias/icones/fleche-sombre.svg" width="24" height="24" alt=""></a>
     </section>
 
     <section class="premiere-seance accueil__section">
       <h2>Votre première séance</h2>
-      <ol>
+      <ol class="etapes">
         <li>
           <h3>Vous réservez une séance d’essai</h3>
           <p>Gratuite, avec un moniteur, pour découvrir la salle et ses règles.</p>

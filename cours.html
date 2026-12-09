@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Les cours — Dévers</title>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/filtres.js" defer></script>
 </head>
 <body>
   <header class="entete">
@@ -25,15 +26,15 @@
     </nav>
   </header>
 
-  <main>
-    <nav aria-label="Fil d’Ariane">
+  <main class="page-interieure catalogue">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
       <ol>
         <li><a href="index.html">Accueil</a></li>
-        <li aria-current="page">Les cours</li>
+        <li aria-current="page"><span aria-hidden="true">/</span>Les cours</li>
       </ol>
     </nav>
     <h1>Les cours</h1>
-    <p>Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les chaussons sont à prévoir, et ils se louent sur place.</p>
+    <p class="page-interieure__intro">Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les chaussons sont à prévoir, et ils se louent sur place.</p>
 
     <form class="filtres-cours" action="cours.html" method="get">
       <fieldset>
