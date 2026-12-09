@@ -25,53 +25,59 @@
     </nav>
   </header>
 
-  <main>
-    <section>
-      <p>Escalade associative</p>
+  <main class="accueil">
+    <section class="accroche accueil__section">
+      <p class="etiquette">Escalade associative</p>
       <h1>Des prises, des copains, et le sol jamais très loin.</h1>
-      <p>Une salle de bloc de 600 m² gérée par ses grimpeurs : 250 blocs renouvelés chaque mois, des cours pour tous les âges et un tarif qui ne vous fera pas tomber.</p>
-      <a href="cours.html">Voir les cours</a>
-      <img src="medias/web/accroche-640.webp" srcset="medias/web/accroche-640.webp 640w, medias/web/accroche-1200.webp 1200w" sizes="100vw" width="640" height="394" alt="Une grimpeuse de dos sur un mur de bloc coloré">
+      <p class="accroche__intro">Une salle de bloc de 600 m² gérée par ses grimpeurs : 250 blocs renouvelés chaque mois, des cours pour tous les âges et un tarif qui ne vous fera pas tomber.</p>
+      <a class="bouton" href="cours.html"><span>Voir les cours</span><img src="medias/icones/fleche-claire.svg" width="24" height="24" alt=""></a>
+      <img class="accroche__photo" src="medias/web/accroche-640.webp" srcset="medias/web/accroche-640.webp 640w, medias/web/accroche-1200.webp 1200w" sizes="(min-width: 72rem) 33rem, (min-width: 52rem) 48vw, calc(100vw - 3rem)" width="640" height="394" alt="Une grimpeuse de dos sur un mur de bloc coloré">
     </section>
 
-    <section>
+    <section class="cours-saison accueil__section">
       <h2>Les cours de la saison</h2>
       <p>De septembre à juin, hors vacances scolaires. La séance d’essai est offerte.</p>
 
-      <ul>
+      <ul class="cours-saison__liste" tabindex="0" aria-label="Les trois cours présentés">
         <li>
-          <article>
-            <img src="medias/web/item-1-petits-grimpeurs-640.webp" srcset="medias/web/item-1-petits-grimpeurs-640.webp 640w, medias/web/item-1-petits-grimpeurs-1200.webp 1200w" sizes="100vw" width="640" height="360" alt="Une enfant grimpe sur un mur aux prises colorées" loading="lazy">
-            <p>Découverte</p>
-            <h3><a href="petits-grimpeurs.html">Petits grimpeurs</a></h3>
-            <p>Mercredi · 14 h – 15 h 30</p>
-            <p>6 à 11 ans</p>
+          <article class="carte-cours">
+            <img class="carte-cours__photo" src="medias/web/item-1-petits-grimpeurs-640.webp" srcset="medias/web/item-1-petits-grimpeurs-640.webp 640w, medias/web/item-1-petits-grimpeurs-1200.webp 1200w" sizes="(min-width: 72rem) 22rem, (min-width: 52rem) 30vw, (min-width: 24rem) 21rem, calc(100vw - 3rem)" width="640" height="360" alt="Une enfant grimpe sur un mur aux prises colorées" loading="lazy">
+            <div class="carte-cours__contenu">
+              <p class="etiquette">Découverte</p>
+              <h3><a href="petits-grimpeurs.html">Petits grimpeurs</a></h3>
+              <p class="carte-cours__detail"><img src="medias/icones/horloge.svg" width="16" height="16" alt=""><span>Mercredi · 14 h – 15 h 30</span></p>
+              <p class="carte-cours__detail"><img src="medias/icones/groupe.svg" width="16" height="16" alt=""><span>6 à 11 ans</span></p>
+            </div>
           </article>
         </li>
         <li>
-          <article>
-            <img src="medias/web/item-3-premiers-pas-adultes-640.webp" srcset="medias/web/item-3-premiers-pas-adultes-640.webp 640w, medias/web/item-3-premiers-pas-adultes-960.webp 960w" sizes="100vw" width="640" height="427" alt="Une grimpeuse sous un mur en dévers, devant un groupe" loading="lazy">
-            <p>Découverte</p>
-            <h3>Premiers pas adultes</h3>
-            <p>Mardi · 19 h – 20 h 30</p>
-            <p>Adultes débutants</p>
+          <article class="carte-cours">
+            <img class="carte-cours__photo" src="medias/web/item-3-premiers-pas-adultes-640.webp" srcset="medias/web/item-3-premiers-pas-adultes-640.webp 640w, medias/web/item-3-premiers-pas-adultes-960.webp 960w" sizes="(min-width: 72rem) 22rem, (min-width: 52rem) 30vw, (min-width: 24rem) 21rem, calc(100vw - 3rem)" width="640" height="427" alt="Une grimpeuse sous un mur en dévers, devant un groupe" loading="lazy">
+            <div class="carte-cours__contenu">
+              <p class="etiquette">Découverte</p>
+              <h3>Premiers pas adultes</h3>
+              <p class="carte-cours__detail"><img src="medias/icones/horloge.svg" width="16" height="16" alt=""><span>Mardi · 19 h – 20 h 30</span></p>
+              <p class="carte-cours__detail"><img src="medias/icones/groupe.svg" width="16" height="16" alt=""><span>Adultes débutants</span></p>
+            </div>
           </article>
         </li>
         <li>
-          <article>
-            <img src="medias/web/item-4-technique-et-lecture-de-bloc-640.webp" srcset="medias/web/item-4-technique-et-lecture-de-bloc-640.webp 640w, medias/web/item-4-technique-et-lecture-de-bloc-1200.webp 1200w" sizes="100vw" width="640" height="427" alt="Un grimpeur évolue autour de gros volumes jaunes" loading="lazy">
-            <p>Progression</p>
-            <h3><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h3>
-            <p>Jeudi · 19 h – 21 h</p>
-            <p>Adultes</p>
+          <article class="carte-cours">
+            <img class="carte-cours__photo" src="medias/web/item-4-technique-et-lecture-de-bloc-640.webp" srcset="medias/web/item-4-technique-et-lecture-de-bloc-640.webp 640w, medias/web/item-4-technique-et-lecture-de-bloc-1200.webp 1200w" sizes="(min-width: 72rem) 22rem, (min-width: 52rem) 30vw, (min-width: 24rem) 21rem, calc(100vw - 3rem)" width="640" height="427" alt="Un grimpeur évolue autour de gros volumes jaunes" loading="lazy">
+            <div class="carte-cours__contenu">
+              <p class="etiquette">Progression</p>
+              <h3><a href="technique-lecture-bloc.html">Technique et lecture de bloc</a></h3>
+              <p class="carte-cours__detail"><img src="medias/icones/horloge.svg" width="16" height="16" alt=""><span>Jeudi · 19 h – 21 h</span></p>
+              <p class="carte-cours__detail"><img src="medias/icones/groupe.svg" width="16" height="16" alt=""><span>Adultes</span></p>
+            </div>
           </article>
         </li>
       </ul>
 
-      <a href="cours.html">Les 6 cours</a>
+      <a class="bouton bouton--contour" href="cours.html"><span>Les 6 cours</span><img src="medias/icones/fleche-sombre.svg" width="24" height="24" alt=""></a>
     </section>
 
-    <section>
+    <section class="premiere-seance accueil__section">
       <h2>Votre première séance</h2>
       <ol>
         <li>
@@ -89,17 +95,17 @@
       </ol>
     </section>
 
-    <figure>
+    <figure class="temoignage accueil__section">
       <blockquote>
         <p>« J’avais le vertige en haut d’un escabeau. Aujourd’hui, je passe mes jeudis soir la tête en bas sous le dévers. »</p>
       </blockquote>
       <figcaption>Karine, adhérente depuis 2025</figcaption>
     </figure>
 
-    <section>
+    <section class="adhesion accueil__section">
       <h2>Adhérer : 180 € l’année</h2>
       <p>L’adhésion donne un accès libre à la salle tous les jours, la location de chaussons à moitié prix et des réductions sur les cours. Tarif réduit à 120 € pour les moins de 18 ans et les étudiants.</p>
-      <a href="contact.html">Réserver une séance d’essai</a>
+      <a class="bouton" href="contact.html"><span>Réserver une séance d’essai</span><img src="medias/icones/fleche-claire.svg" width="24" height="24" alt=""></a>
     </section>
   </main>
 

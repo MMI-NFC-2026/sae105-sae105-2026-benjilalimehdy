@@ -264,3 +264,215 @@ img {
   font-size: var(--taille-petite);
   line-height: 1.45;
 }
+
+.accueil__section {
+  display: grid;
+  gap: var(--espace-24);
+  justify-items: start;
+  padding: var(--espace-48) max(var(--espace-24), calc((100% - 69rem) / 2));
+}
+
+.accueil__section :is(h1, h2, h3, p, ul, ol, blockquote) {
+  margin: 0;
+}
+
+.accroche,
+.adhesion,
+.temoignage {
+  gap: var(--espace-16);
+}
+
+.accroche {
+  padding-block-start: var(--espace-32);
+}
+
+.accroche__intro {
+  max-inline-size: 46ch;
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-intertitre);
+  line-height: 1.45;
+}
+
+.accroche__photo,
+.carte-cours__photo {
+  inline-size: 100%;
+  object-fit: cover;
+}
+
+.accroche__photo {
+  block-size: 13rem;
+  border-radius: var(--rayon-carte);
+}
+
+.etiquette {
+  inline-size: fit-content;
+  padding: var(--espace-4) var(--espace-12);
+  border-radius: var(--rayon-pilule);
+  background-color: var(--couleur-accent-secondaire);
+  color: var(--couleur-texte);
+  font-size: var(--taille-petite);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-8);
+  min-block-size: 3rem;
+  max-inline-size: 100%;
+  padding: var(--espace-12) var(--espace-24);
+  border-radius: var(--rayon-pilule);
+  background-color: var(--couleur-accent);
+  color: var(--couleur-texte-inverse);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.bouton:focus-visible {
+  outline-color: var(--couleur-accent);
+}
+
+.bouton:hover {
+  text-decoration: underline;
+}
+
+.bouton img,
+.carte-cours__detail img {
+  flex: none;
+}
+
+.bouton--contour {
+  border: 2px solid currentColor;
+  background-color: transparent;
+  color: var(--couleur-texte);
+}
+
+.cours-saison {
+  background-color: var(--couleur-surface-secondaire);
+}
+
+.cours-saison__liste {
+  display: flex;
+  gap: var(--espace-16);
+  inline-size: 100%;
+  min-inline-size: 0;
+  overflow-x: auto;
+  padding: 0 0 var(--espace-8);
+}
+
+.cours-saison__liste > li {
+  display: flex;
+  flex: 0 0 min(100%, 21rem);
+  min-inline-size: 0;
+}
+
+.carte-cours {
+  inline-size: 100%;
+  overflow: hidden;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface);
+}
+
+.carte-cours__photo {
+  block-size: 11rem;
+}
+
+.carte-cours__contenu {
+  display: grid;
+  gap: var(--espace-8);
+  padding: var(--espace-16) var(--espace-16) var(--espace-24);
+}
+
+.carte-cours__contenu h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.carte-cours__contenu h3 a:hover,
+.carte-cours__contenu h3 a:focus-visible {
+  text-decoration: underline;
+}
+
+.carte-cours__detail {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-8);
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-petite);
+  line-height: 1.45;
+}
+
+.premiere-seance ol {
+  display: grid;
+  gap: var(--espace-24);
+  padding-inline-start: calc(var(--espace-48) + var(--espace-12));
+}
+
+.premiere-seance li::marker {
+  color: var(--couleur-accent);
+  font-family: var(--police-titres);
+  font-size: var(--taille-titre-section);
+  font-weight: 800;
+}
+
+.premiere-seance li p {
+  margin-block-start: var(--espace-4);
+  color: var(--couleur-texte-secondaire);
+}
+
+.temoignage {
+  margin: 0;
+  background-color: var(--couleur-surface-inversee);
+  color: var(--couleur-texte-inverse);
+}
+
+.temoignage blockquote {
+  max-inline-size: 44ch;
+  font-family: var(--police-titres);
+  font-size: var(--taille-citation);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.temoignage figcaption {
+  color: var(--couleur-accent-secondaire);
+  font-weight: 700;
+}
+
+.adhesion > p {
+  max-inline-size: 67ch;
+}
+
+@media (min-width: 52rem) {
+  .accroche {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--espace-48);
+    align-items: start;
+  }
+
+  .accroche > :not(.accroche__photo) {
+    grid-column: 1;
+  }
+
+  .accroche__photo {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    align-self: stretch;
+    block-size: 100%;
+    min-block-size: 15rem;
+  }
+
+  .cours-saison__liste > li {
+    flex: 1;
+  }
+
+  .premiere-seance ol {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--espace-48);
+  }
+}
