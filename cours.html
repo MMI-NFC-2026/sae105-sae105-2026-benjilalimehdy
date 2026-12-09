@@ -35,7 +35,7 @@
     <h1>Les cours</h1>
     <p>Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les chaussons sont à prévoir, et ils se louent sur place.</p>
 
-    <form action="cours.html" method="get">
+    <form class="filtres-cours" action="cours.html" method="get">
       <fieldset>
         <legend>Filtrer les cours</legend>
         <label for="public">Public</label>
@@ -53,11 +53,11 @@
           <option value="progression">Progression</option>
           <option value="perfectionnement">Perfectionnement</option>
         </select>
-        <button type="submit">Filtrer</button>
+        <button class="bouton" type="submit">Filtrer</button>
       </fieldset>
     </form>
 
-    <p id="compteur-cours" role="status">6 cours cette saison</p>
+    <p class="filtres-cours__compteur" id="compteur-cours" role="status">6 cours cette saison</p>
     <ul class="catalogue-cours">
       <li>
         <article class="carte-cours carte-cours--inclinee" data-public="enfants" data-niveau="decouverte">

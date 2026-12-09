@@ -758,3 +758,54 @@ img {
   font-size: var(--taille-citation);
   line-height: 1.2;
 }
+
+.filtres-cours,
+.filtres-cours__compteur {
+  margin-inline: max(var(--espace-24), calc((100% - 66rem) / 2));
+}
+
+.filtres-cours {
+  max-inline-size: 32rem;
+  padding: var(--espace-16);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-secondaire);
+}
+
+.filtres-cours fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.filtres-cours legend,
+.filtres-cours label {
+  font-weight: 700;
+}
+
+.filtres-cours legend {
+  margin-block-end: var(--espace-12);
+  padding: 0;
+}
+
+.filtres-cours label {
+  display: block;
+  margin-block-end: var(--espace-4);
+}
+
+.filtres-cours select {
+  display: block;
+  inline-size: 100%;
+  min-block-size: 3rem;
+  margin-block-end: var(--espace-12);
+  padding: var(--espace-8) var(--espace-16);
+  border: 1px solid var(--couleur-texte-secondaire);
+  border-radius: var(--rayon-pilule);
+  background-color: var(--couleur-surface);
+  color: var(--couleur-texte);
+}
+
+.filtres-cours .bouton {
+  border: 0;
+  cursor: pointer;
+}
