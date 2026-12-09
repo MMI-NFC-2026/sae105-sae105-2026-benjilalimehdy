@@ -25,60 +25,69 @@
     </nav>
   </header>
 
-  <main>
-    <nav aria-label="Fil d’Ariane">
+  <main class="contact">
+    <nav class="contact__ariane" aria-label="Fil d’Ariane">
       <ol>
         <li><a href="index.html">Accueil</a></li>
-        <li aria-current="page">Contact</li>
+        <li aria-current="page"><span aria-hidden="true">/</span> Contact</li>
       </ol>
     </nav>
     <h1>Contact</h1>
-    <p>Une question sur un cours, une séance d’essai, un anniversaire à la salle ? Écrivez-nous : nous répondons sous 48 heures.</p>
+    <p class="contact__intro">Une question sur un cours, une séance d’essai, un anniversaire à la salle ? Écrivez-nous : nous répondons sous 48 heures.</p>
 
-    <form method="post" aria-describedby="etat-formulaire">
-      <p>
+    <form class="contact__formulaire" method="post" aria-describedby="etat-formulaire">
+      <p class="contact__champ">
         <label for="nom">Nom</label>
         <input type="text" id="nom" name="nom" autocomplete="name" required>
       </p>
-      <p>
+      <p class="contact__champ">
         <label for="courriel">Courriel</label>
         <input type="email" id="courriel" name="courriel" autocomplete="email" aria-describedby="aide-courriel" required>
         <small id="aide-courriel">Pour vous répondre — jamais transmis.</small>
       </p>
-      <p>
+      <p class="contact__champ">
         <label for="telephone">Téléphone (facultatif)</label>
         <input type="tel" id="telephone" name="telephone" autocomplete="tel">
       </p>
-      <p>
+      <p class="contact__champ">
         <label for="objet">Objet</label>
-        <select id="objet" name="objet">
+        <select id="objet" name="objet" aria-describedby="aide-objet" required>
+          <option value="" selected disabled>Choisir un objet</option>
           <option value="essai">Séance d’essai</option>
           <option value="inscription">Inscription à un cours</option>
           <option value="groupe">Anniversaire ou groupe</option>
           <option value="autre">Autre</option>
         </select>
+        <small id="aide-objet">Séance d’essai · Inscription à un cours · Anniversaire ou groupe · Autre</small>
       </p>
-      <p>
+      <p class="contact__champ">
         <label for="message">Message</label>
-        <textarea id="message" name="message" rows="6" required></textarea>
+        <textarea id="message" name="message" rows="4" required></textarea>
       </p>
-      <p>
+      <p class="contact__consentement">
         <input type="checkbox" id="consentement" name="consentement" required>
         <label for="consentement">J’accepte que mes données servent uniquement à traiter ma demande.</label>
       </p>
-      <p id="etat-formulaire">L’envoi en ligne sera disponible après la mise en service du formulaire.</p>
-      <button type="submit" disabled>Envoyer le message</button>
+      <button class="bouton contact__envoi" type="submit" disabled>Envoyer le message</button>
+      <small id="etat-formulaire">L’envoi en ligne sera disponible après la mise en service du formulaire.</small>
     </form>
 
-    <section>
+    <section class="contact__acces">
       <h2>Nous trouver</h2>
-      <address>
-        18 rue de la Halle, 25200 Grand-Charmont<br>
-        <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a><br>
-        <a href="tel:+33353010077">03 53 01 00 77</a>
+      <address class="contact__coordonnees">
+        <p><img src="medias/icones/lieu.svg" width="16" height="16" alt=""><span>18 rue de la Halle, 25200 Grand-Charmont</span></p>
+        <p><img src="medias/icones/contact-horloge.svg" width="16" height="16" alt=""><span>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</span></p>
+        <p><img src="medias/icones/contact-courriel.svg" width="16" height="16" alt=""><a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a></p>
+        <p><img src="medias/icones/contact-telephone.svg" width="16" height="16" alt=""><a href="tel:+33353010077">03 53 01 00 77</a></p>
       </address>
-      <p>du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h</p>
-      <p>Le plan d’accès sera ajouté ici.</p>
+      <div class="contact__plan">
+        <h3>Plan d’accès</h3>
+        <p>18 rue de la Halle, 25200 Grand-Charmont</p>
+        <a class="bouton bouton--contour" href="https://www.google.com/maps/search/?api=1&amp;query=18%20rue%20de%20la%20Halle%2C%2025200%20Grand-Charmont">
+          <span>Ouvrir l’itinéraire</span>
+          <img src="medias/icones/fleche-sombre.svg" width="24" height="24" alt="">
+        </a>
+      </div>
     </section>
   </main>
 
