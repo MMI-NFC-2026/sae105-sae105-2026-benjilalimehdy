@@ -17,11 +17,20 @@
       <img src="medias/icones/menu.svg" width="24" height="24" alt="">
     </button>
     <nav class="menu-site" id="menu-site" popover aria-label="Navigation principale">
-      <ul>
+      <div class="menu-site__barre">
+        <a class="entete__logo menu-site__logo" href="index.html">
+          <img src="medias/icones/logo-menu.svg" width="24" height="24" alt="">
+          Dévers
+        </a>
+        <button class="menu-site__fermer" type="button" popovertarget="menu-site" popovertargetaction="hide" aria-label="Fermer le menu" autofocus>
+          <img src="medias/icones/fermer.svg" width="24" height="24" alt="">
+        </button>
+      </div>
+      <ul class="menu-site__liens">
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="cours.html">Les cours</a></li>
         <li><a href="l-association.html">L’association</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
       </ul>
     </nav>
   </header>

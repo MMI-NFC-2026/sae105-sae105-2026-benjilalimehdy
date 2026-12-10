@@ -156,22 +156,79 @@ img {
   cursor: pointer;
 }
 
+.menu-site__barre {
+  display: none;
+}
+
 @supports selector(:popover-open) {
   .entete__bouton {
     display: grid;
   }
 
+  body:has(.menu-site:popover-open) {
+    overflow: hidden;
+  }
+
+  body:has(.menu-site:popover-open) > :not(.entete),
+  .entete:has(.menu-site:popover-open) > :not(.menu-site) {
+    visibility: hidden;
+  }
+
   .menu-site:popover-open {
-    inset: 4rem var(--espace-12) auto auto;
-    inline-size: min(20rem, calc(100% - var(--espace-24)));
-    max-block-size: calc(100% - 4.75rem);
+    position: fixed;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    max-inline-size: none;
+    max-block-size: none;
     margin: 0;
-    padding: var(--espace-8) var(--espace-16);
-    border: 1px solid var(--couleur-bordure);
-    border-radius: var(--rayon-carte);
-    background-color: var(--couleur-surface);
-    color: var(--couleur-texte);
+    padding: 0 var(--espace-12) var(--espace-48) var(--espace-24);
     overflow: auto;
+    border: 0;
+    background-color: var(--couleur-surface-inversee);
+    color: var(--couleur-texte-inverse);
+  }
+
+  .menu-site__barre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: 4rem;
+  }
+
+  .menu-site__fermer {
+    display: grid;
+    place-items: center;
+    flex: none;
+    inline-size: 3rem;
+    block-size: 3rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--rayon-pilule);
+    background-color: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .menu-site .menu-site__liens {
+    display: grid;
+    justify-items: start;
+    gap: 1.25rem;
+    margin-block-start: var(--espace-32);
+  }
+
+  .menu-site__liens a {
+    font-family: var(--police-titres);
+    font-size: var(--taille-titre-section);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+  }
+
+  .menu-site .menu-site__liens a[aria-current] {
+    color: var(--couleur-accent-secondaire);
+    font-weight: 800;
+    text-decoration: underline;
   }
 }
 
@@ -202,7 +259,6 @@ img {
   text-decoration: underline;
 }
 
-.menu-site a[aria-current="page"],
 .pied-page__nav a[aria-current="page"] {
   font-weight: 700;
   text-decoration: underline;
