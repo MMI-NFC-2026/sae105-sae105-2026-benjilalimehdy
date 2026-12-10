@@ -1220,3 +1220,9 @@ img {
   border: 0;
   cursor: pointer;
 }
+
+.contact__conditions-essai {
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-petite);
+  line-height: 1.45;
+}
