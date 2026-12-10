@@ -1207,6 +1207,7 @@ img {
 
 .association__partenaires li {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-content: center;
   justify-items: center;
   gap: var(--espace-4);
@@ -1289,4 +1290,10 @@ img {
 .contact__carte {
   inline-size: 100%;
   border-radius: var(--espace-16);
+}
+
+.association__partenaires img {
+  inline-size: 100%;
+  block-size: 6.5rem;
+  object-fit: contain;
 }
