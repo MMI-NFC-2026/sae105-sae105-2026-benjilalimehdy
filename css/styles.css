@@ -1207,7 +1207,9 @@ img {
 
 .association__partenaires li {
   display: grid;
-  place-items: center;
+  place-content: center;
+  justify-items: center;
+  gap: var(--espace-4);
   min-block-size: 4.5rem;
   padding: var(--espace-8);
   border-radius: var(--rayon-carte);
@@ -1282,4 +1284,9 @@ img {
   color: var(--couleur-texte-secondaire);
   font-size: var(--taille-petite);
   line-height: 1.45;
+}
+
+.contact__carte {
+  inline-size: 100%;
+  border-radius: var(--espace-16);
 }
