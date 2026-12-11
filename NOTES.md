@@ -35,3 +35,5 @@ Sur l’accueil, les boutons Précédent et Suivant font défiler le carrousel d
 Sur la page Les cours, le script lit le public et le niveau des cartes avec dataset. Quand on valide les filtres, il masque les cours qui ne correspondent pas et met à jour le compteur sans recharger la page. Sur la page 404, la recherche compare les mots saisis aux titres et mots-clés des pages, sans distinction de casse ni d’accent.
 
 ## L’IA
+
+J’ai travaillé sur la maquette Figma, pris les décisions sur le rendu du site et comparé les pages à la maquette pour repérer les écarts. J’ai utilisé ChatGPT pour m’aider à comprendre certaines balises HTML et à trouver des solutions quand je bloquais. Je lui ai aussi confié des tâches ponctuelles, comme la recherche d’une vidéo de bloc et quelques retouches CSS. Il m’a également aidé à programmer le carrousel et la galerie de photos, que j’ai fait ajuster en fonction du résultat à l’écran.
