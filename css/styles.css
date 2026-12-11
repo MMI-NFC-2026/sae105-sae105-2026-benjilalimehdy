@@ -1291,3 +1291,76 @@ img {
   block-size: 6.5rem;
   object-fit: contain;
 }
+
+.photo-agrandissable {
+  display: block;
+  border-radius: var(--rayon-carte);
+  cursor: zoom-in;
+}
+
+html:has(.visionneuse[open]) {
+  overflow: hidden;
+}
+
+.visionneuse {
+  inline-size: min(42rem, calc(100% - 2rem));
+  max-block-size: calc(100% - 2rem);
+  box-sizing: border-box;
+  overflow: auto;
+  padding: var(--espace-16);
+  border: 0;
+  border-radius: var(--rayon-carte);
+  background: var(--couleur-surface-inversee);
+  color: var(--couleur-texte-inverse);
+}
+
+.visionneuse::backdrop {
+  background: rgb(31 26 51 / 75%);
+}
+
+.visionneuse__entete,
+.visionneuse__commandes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espace-8);
+}
+
+.visionneuse h2 {
+  margin: 0;
+}
+
+.visionneuse figure {
+  margin: var(--espace-16) 0;
+}
+
+.visionneuse img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: min(52dvh, 30rem);
+  object-fit: contain;
+  border-radius: var(--rayon-carte);
+}
+
+.visionneuse figcaption {
+  margin-block-start: var(--espace-8);
+}
+
+.visionneuse .bouton {
+  border: 0;
+  cursor: pointer;
+}
+
+.visionneuse .bouton:focus-visible {
+  outline-color: var(--couleur-accent-secondaire);
+}
+
+.visionneuse__statut {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
