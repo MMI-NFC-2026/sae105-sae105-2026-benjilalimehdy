@@ -12,7 +12,7 @@
 
 - **Nom** : Mehdy BENJILALI
 - **Groupe** : Gr A1
-- **URL du site** :
+- **URL du site** : https://brilliant-creponne-7b280c.netlify.app
 - **URL Figma** : https://www.figma.com/design/5MO0abkC0zW2ZIuIk1nPqI
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
